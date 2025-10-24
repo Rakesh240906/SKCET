@@ -1,0 +1,56 @@
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(10, 147, 147);
+    border: none;
+    border-radius: 20px;
+    margin-left: 300px;
+    margin-right: 300px;
+    padding: 2px;
+}
+
+h5{
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+label{
+    background-color: rgb(252, 252, 181);
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-right: 50px;
+    padding: 5px 50px 5px 50px;
+    box-shadow: 10px 10px 20px grey;
+}
+
+input{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px 150px 5px 150px;
+    background-color: rgb(246, 246, 229);
+}
+
+input:hover{
+    background-color : rgb(245, 245, 205);
+    box-shadow: 10px 10px 20px rgb(91, 91, 91);
+}
+
+button{
+    background-color: rgb(65, 123, 238);
+    padding: 5px 200px 5px 200px;
+    border-radius: 10px;
+    margin-left: 100px;
+}
+
+button:hover{
+    background-color: rgb(18, 92, 239);
+    border-radius: 25px;
+    box-shadow: 10px 10px 20px rgb(86, 86, 86);
+}
+
+.back{
+    background-color: aqua;
+    border: 2px solid black;
+    padding: 50px 0px 50px 0px;
+    margin: 100px;
+    border-radius: 100px;
+}

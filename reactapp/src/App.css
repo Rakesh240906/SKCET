@@ -1,0 +1,54 @@
+.btn {
+  padding: 10px 20px;
+  border: 2px solid black;
+  width: 300px;
+  background-color: lightblue;
+  margin: 50px;
+  box-shadow: 5px 5px 10px grey;
+}
+.btn:hover {
+  background-color: rgb(200, 236, 133);
+  color: white;
+  border-radius: 25px;
+  box-shadow: 10px 10px 20px rgb(29, 29, 29);
+}
+
+h2{
+  color: white;
+}
+
+label{
+  background-color: lightsalmon;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 2px;
+  margin: 20px;
+}
+
+input{
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 30px;
+}
+
+#btn{
+  background-color: lightgreen;
+  border-radius: 10px;
+  padding: 5px 20px 5px 20px;
+  margin-left: 100px;
+  margin-top: 30px;
+}
+
+#btn:hover{
+  background-color: green;
+  border-radius: 15px;
+}
+
+.err{
+  color: red;
+}
+
+.suc{
+  color: green;
+}
