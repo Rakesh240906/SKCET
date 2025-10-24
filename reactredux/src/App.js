@@ -36,13 +36,7 @@ function App() {
       name: "Rakesh",
       age: 19
     }
-    const res = await fetch("https://api.thecatapi.com/v1/images/search", {
-      method: 'POST',
-      body: JSON.stringify(obj),
-      headers: {
-        "college" : "SKCET"
-      }
-    })
+    const res = await fetch("https://api.thecatapi.com/v1/images/search")
     const data = await res.json()
     console.log(data[0].url);    
     setimgdata(data[0].url)
